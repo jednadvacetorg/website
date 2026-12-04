@@ -72,14 +72,14 @@ export const navigationItems: NavigationMenuItem[] = [
       {
         label: 'Finito',
         description: 'Jednoduchá a soukromá pokladní aplikace pro obchodníky',
-        icon: 'streamline:shopping-cart-1-remix',
+        icon: 'projects:finito',
         to: 'https://finito.fit/',
         target: '_blank',
       },
       {
         label: 'Linky',
         description: 'Jednoduchá a soukromá mobilní peněženka s chatem',
-        icon: 'streamline:chat-bubble-typing-oval-remix',
+        icon: 'projects:linky',
         to: 'https://linky.fit',
         target: '_blank',
       },
