@@ -203,6 +203,8 @@ export default defineNuxtConfig({
 
   icon: {
     collections: iconLibraries,
+    // Monochrome icons traced from project logos (navigation "Projekty").
+    customCollections: [{ prefix: 'projects', dir: './app/assets/icons/projects' }],
     provider: isDevelopment ? 'server' : 'none',
     fallbackToApi: false,
     serverBundle: { collections: iconLibraries },

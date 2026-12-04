@@ -6,4 +6,4 @@ links:
 donateLnAddress: hynek@linky.fit
 ---
 
-Zakladatel české Jednadvacet, produkťák v Trezoru a zakladatel projektu [Linky](https://linky.fit/). Pracuje především na adopci bitcoinu.
+Zakladatel české Jednadvacet a projektu [Linky](https://linky.fit/). Pracuje také na projektu [Finito](https://finito.fit/) a i obecněji na adopci bitcoinu.
