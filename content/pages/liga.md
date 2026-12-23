@@ -86,17 +86,19 @@ description: Body ze všech potvrzených kol se sčítají do společného žeb�
 | 7 | Plzničkári | Banská Bystrica | 1 | 20 |
 | 7 | Baťovci Lite | Partizánske | 1 | 20 |
 | 7 | Plan B | Banská Štiavnica | 1 | 20 |
-| 12 | MFF Fuckboyz | Praha | 1 | 19 |
-| 12 | BTC Forever | Ostrava | 1 | 19 |
-| 14 | Lord Seno | Levice | 1 | 18 |
-| 15 | Kurucovci | Brno | 1 | 17 |
-| 16 | BTC One Woman Show | Kladno | 1 | 16 |
-| 16 | Smoky | Levice | 1 | 16 |
-| 18 | Noví nováčci | Liberec | 1 | 15 |
-| 18 | Klavír | Banská Štiavnica | 1 | 15 |
-| 18 | Bitcoin of a Down | Levice | 1 | 15 |
-| 21 | MARTEES-BTC | Králův Dvůr | 1 | 7 |
-| 21 | Andrea | Levice | 1 | 7 |
+| 7 | Prievidza21Team | Prievidza | 1 | 20 |
+| 13 | MFF Fuckboyz | Praha | 1 | 19 |
+| 13 | BTC Forever | Ostrava | 1 | 19 |
+| 13 | Hošťálková | Valašské Meziříčí | 1 | 19 |
+| 16 | Lord Seno | Levice | 1 | 18 |
+| 17 | Kurucovci | Brno | 1 | 17 |
+| 18 | BTC One Woman Show | Kladno | 1 | 16 |
+| 18 | Smoky | Levice | 1 | 16 |
+| 20 | Noví nováčci | Liberec | 1 | 15 |
+| 20 | Klavír | Banská Štiavnica | 1 | 15 |
+| 20 | Bitcoin of a Down | Levice | 1 | 15 |
+| 23 | MARTEES-BTC | Králův Dvůr | 1 | 7 |
+| 23 | Andrea | Levice | 1 | 7 |
 
 ### Pokročilí
 
@@ -128,16 +130,18 @@ description: Body ze všech potvrzených kol se sčítají do společného žeb�
 | 20 | Boo!!! | Ostrava | 1 | 14 |
 | 20 | Ostrava A | Ostrava | 1 | 14 |
 | 20 | Svedkovia Satoshiho | Košice | 1 | 14 |
-| 27 | Krakonoš | Trutnov | 1 | 13 |
-| 28 | Terrani | Ostrava | 1 | 12 |
-| 28 | Recovery | Banská Štiavnica | 1 | 12 |
-| 30 | Kotíci | Šumperk | 1 | 11 |
-| 30 | North Stars | Liberec | 1 | 11 |
-| 30 | Mezinárodní | České Budějovice | 1 | 11 |
-| 33 | Třeboňáci | České Budějovice | 1 | 8 |
-| 34 | Šumperští CRYPTOJEZEVCI | Šumperk | 1 | 7 |
-| 35 | Těžaři | Teplice | 1 | 1 |
-| 35 | Zcash | Ostrava | 1 | 1 |
+| 20 | Prievidza21Team | Prievidza | 1 | 14 |
+| 28 | Krakonoš | Trutnov | 1 | 13 |
+| 29 | Terrani | Ostrava | 1 | 12 |
+| 29 | Recovery | Banská Štiavnica | 1 | 12 |
+| 29 | BUM | Valašské Meziříčí | 1 | 12 |
+| 32 | Kotíci | Šumperk | 1 | 11 |
+| 32 | North Stars | Liberec | 1 | 11 |
+| 32 | Mezinárodní | České Budějovice | 1 | 11 |
+| 35 | Třeboňáci | České Budějovice | 1 | 8 |
+| 36 | Šumperští CRYPTOJEZEVCI | Šumperk | 1 | 7 |
+| 37 | Těžaři | Teplice | 1 | 1 |
+| 37 | Zcash | Ostrava | 1 | 1 |
 
 Výsledky průběžně aktualizujeme po odehrání ligového kola v daných městech.
 ::
