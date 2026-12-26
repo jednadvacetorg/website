@@ -39,7 +39,7 @@ features:
 ::u-page-section
 ---
 title: Sezóna 2026/27
-description: Čtyři ligová kola, společný žebříček pro Česko a Slovensko.
+description: Týmy z Česka, Slovenska a Paraguaye sbírají body ve čtyřech kolech.
 ---
 
 #body
@@ -66,7 +66,7 @@ description: Čtyři ligová kola, společný žebříček pro Česko a Slovensk
 ::u-page-section
 ---
 title: Průběžné pořadí
-description: Body ze všech potvrzených kol se sčítají do společného žebříčku CZ a SK.
+description: Pořadí v každé kategorii určuje součet bodů ze všech potvrzených kol.
 ---
 
 #body
@@ -87,18 +87,23 @@ description: Body ze všech potvrzených kol se sčítají do společného žeb�
 | 7 | Baťovci Lite | Partizánske | 1 | 20 |
 | 7 | Plan B | Banská Štiavnica | 1 | 20 |
 | 7 | Prievidza21Team | Prievidza | 1 | 20 |
-| 13 | MFF Fuckboyz | Praha | 1 | 19 |
-| 13 | BTC Forever | Ostrava | 1 | 19 |
-| 13 | Hošťálková | Valašské Meziříčí | 1 | 19 |
-| 16 | Lord Seno | Levice | 1 | 18 |
-| 17 | Kurucovci | Brno | 1 | 17 |
-| 18 | BTC One Woman Show | Kladno | 1 | 16 |
-| 18 | Smoky | Levice | 1 | 16 |
-| 20 | Noví nováčci | Liberec | 1 | 15 |
-| 20 | Klavír | Banská Štiavnica | 1 | 15 |
-| 20 | Bitcoin of a Down | Levice | 1 | 15 |
-| 23 | MARTEES-BTC | Králův Dvůr | 1 | 7 |
-| 23 | Andrea | Levice | 1 | 7 |
+| 7 | Horká Půda | Brandýs nad Labem | 1 | 20 |
+| 7 | Olimpia | Asunción | 1 | 20 |
+| 7 | BIP 333 | Asunción | 1 | 20 |
+| 16 | MFF Fuckboyz | Praha | 1 | 19 |
+| 16 | BTC Forever | Ostrava | 1 | 19 |
+| 16 | Hošťálková | Valašské Meziříčí | 1 | 19 |
+| 19 | Lord Seno | Levice | 1 | 18 |
+| 19 | Tatran Hodlers | Poprad | 1 | 18 |
+| 21 | Kurucovci | Brno | 1 | 17 |
+| 22 | BTC One Woman Show | Kladno | 1 | 16 |
+| 22 | Smoky | Levice | 1 | 16 |
+| 24 | Noví nováčci | Liberec | 1 | 15 |
+| 24 | Klavír | Banská Štiavnica | 1 | 15 |
+| 24 | Bitcoin of a Down | Levice | 1 | 15 |
+| 27 | The Beartles | Asunción | 1 | 13 |
+| 28 | MARTEES-BTC | Králův Dvůr | 1 | 7 |
+| 28 | Andrea | Levice | 1 | 7 |
 
 ### Pokročilí
 
@@ -106,42 +111,46 @@ description: Body ze všech potvrzených kol se sčítají do společného žeb�
 | --- | --- | --- | --- | --- |
 | 1 | Eddiesons | Liberec | 1 | 21 |
 | 2 | Šohaji | Kyjov | 1 | 20 |
-| 3 | TBD | Praha | 1 | 19 |
-| 3 | Polovodiče | Brno | 1 | 19 |
-| 3 | Batošíci | Bratislava | 1 | 19 |
-| 6 | BEZE JMÉNA | Praha | 1 | 18 |
-| 6 | Hradubice | Hradec Králové | 1 | 18 |
-| 6 | Moravští bitcoineři | Ostrava | 1 | 18 |
-| 9 | Highlenders | Jihlava | 1 | 17 |
-| 9 | We Are All Satoshi | Teplice | 1 | 17 |
-| 9 | Vlci ze Zwittau | Svitavy | 1 | 17 |
-| 9 | Nevím | Pardubice | 1 | 17 |
-| 13 | Twentyone.world | Praha | 1 | 16 |
-| 13 | Výborní Štosáci | České Budějovice | 1 | 16 |
-| 15 | BTC…DNO | Kladno | 1 | 15 |
-| 15 | Olomoučtí tipaři | Olomouc | 1 | 15 |
-| 15 | Lions | Levice | 1 | 15 |
-| 15 | Baťovci – ADV | Partizánske | 1 | 15 |
-| 15 | Tím 1 | Košice | 1 | 15 |
-| 20 | NOBRAINERS | Liberec | 1 | 14 |
-| 20 | BTCG + KNK | České Budějovice | 1 | 14 |
-| 20 | Disposable | Brno | 1 | 14 |
-| 20 | Kmásek Team | Brno | 1 | 14 |
-| 20 | Boo!!! | Ostrava | 1 | 14 |
-| 20 | Ostrava A | Ostrava | 1 | 14 |
-| 20 | Svedkovia Satoshiho | Košice | 1 | 14 |
-| 20 | Prievidza21Team | Prievidza | 1 | 14 |
-| 28 | Krakonoš | Trutnov | 1 | 13 |
-| 29 | Terrani | Ostrava | 1 | 12 |
-| 29 | Recovery | Banská Štiavnica | 1 | 12 |
-| 29 | BUM | Valašské Meziříčí | 1 | 12 |
-| 32 | Kotíci | Šumperk | 1 | 11 |
-| 32 | North Stars | Liberec | 1 | 11 |
-| 32 | Mezinárodní | České Budějovice | 1 | 11 |
-| 35 | Třeboňáci | České Budějovice | 1 | 8 |
-| 36 | Šumperští CRYPTOJEZEVCI | Šumperk | 1 | 7 |
-| 37 | Těžaři | Teplice | 1 | 1 |
-| 37 | Zcash | Ostrava | 1 | 1 |
+| 2 | Bad Entropy | Asunción | 1 | 20 |
+| 4 | TBD | Praha | 1 | 19 |
+| 4 | Polovodiče | Brno | 1 | 19 |
+| 4 | Batošíci | Bratislava | 1 | 19 |
+| 7 | BEZE JMÉNA | Praha | 1 | 18 |
+| 7 | Hradubice | Hradec Králové | 1 | 18 |
+| 7 | Moravští bitcoineři | Ostrava | 1 | 18 |
+| 7 | Casa Origen | Asunción | 1 | 18 |
+| 7 | Satoshi Left | Asunción | 1 | 18 |
+| 12 | Highlenders | Jihlava | 1 | 17 |
+| 12 | We Are All Satoshi | Teplice | 1 | 17 |
+| 12 | Vlci ze Zwittau | Svitavy | 1 | 17 |
+| 12 | Nevím | Pardubice | 1 | 17 |
+| 16 | Twentyone.world | Praha | 1 | 16 |
+| 16 | Výborní Štosáci | České Budějovice | 1 | 16 |
+| 18 | BTC…DNO | Kladno | 1 | 15 |
+| 18 | Olomoučtí tipaři | Olomouc | 1 | 15 |
+| 18 | Lions | Levice | 1 | 15 |
+| 18 | Baťovci – ADV | Partizánske | 1 | 15 |
+| 18 | Tím 1 | Košice | 1 | 15 |
+| 18 | Teplý quiche | Brandýs nad Labem | 1 | 15 |
+| 24 | NOBRAINERS | Liberec | 1 | 14 |
+| 24 | BTCG + KNK | České Budějovice | 1 | 14 |
+| 24 | Disposable | Brno | 1 | 14 |
+| 24 | Kmásek Team | Brno | 1 | 14 |
+| 24 | Boo!!! | Ostrava | 1 | 14 |
+| 24 | Ostrava A | Ostrava | 1 | 14 |
+| 24 | Svedkovia Satoshiho | Košice | 1 | 14 |
+| 24 | Prievidza21Team | Prievidza | 1 | 14 |
+| 32 | Krakonoš | Trutnov | 1 | 13 |
+| 33 | Terrani | Ostrava | 1 | 12 |
+| 33 | Recovery | Banská Štiavnica | 1 | 12 |
+| 33 | BUM | Valašské Meziříčí | 1 | 12 |
+| 36 | Kotíci | Šumperk | 1 | 11 |
+| 36 | North Stars | Liberec | 1 | 11 |
+| 36 | Mezinárodní | České Budějovice | 1 | 11 |
+| 39 | Třeboňáci | České Budějovice | 1 | 8 |
+| 40 | Šumperští CRYPTOJEZEVCI | Šumperk | 1 | 7 |
+| 41 | Těžaři | Teplice | 1 | 1 |
+| 41 | Zcash | Ostrava | 1 | 1 |
 
 Výsledky průběžně aktualizujeme po odehrání ligového kola v daných městech.
 ::
