@@ -75,35 +75,36 @@ description: Pořadí v každé kategorii určuje součet bodů ze všech potvrz
 
 | Pořadí | Tým | Město | Odehráno | Body |
 | --- | --- | --- | --- | --- |
-| 1 | Pokec o Svobodě | Praha | 1 | 21 |
-| 1 | Satoshiho Půllitr | Plzeň | 1 | 21 |
-| 1 | Alfrédovci | Olomouc | 1 | 21 |
-| 1 | Jdeme na nulu | Brno | 1 | 21 |
-| 1 | Hrnečci | Brno | 1 | 21 |
-| 1 | Space B | Banská Bystrica | 1 | 21 |
-| 7 | NO A CO | Praha | 1 | 20 |
-| 7 | Bratrství nápadů | Liberec | 1 | 20 |
-| 7 | Plzničkári | Banská Bystrica | 1 | 20 |
-| 7 | Baťovci Lite | Partizánske | 1 | 20 |
-| 7 | Plan B | Banská Štiavnica | 1 | 20 |
-| 7 | Prievidza21Team | Prievidza | 1 | 20 |
-| 7 | Horká Půda | Brandýs nad Labem | 1 | 20 |
-| 7 | Olimpia | Asunción | 1 | 20 |
-| 7 | BIP 333 | Asunción | 1 | 20 |
-| 16 | MFF Fuckboyz | Praha | 1 | 19 |
-| 16 | BTC Forever | Ostrava | 1 | 19 |
-| 16 | Hošťálková | Valašské Meziříčí | 1 | 19 |
-| 19 | Lord Seno | Levice | 1 | 18 |
-| 19 | Tatran Hodlers | Poprad | 1 | 18 |
-| 21 | Kurucovci | Brno | 1 | 17 |
-| 22 | BTC One Woman Show | Kladno | 1 | 16 |
-| 22 | Smoky | Levice | 1 | 16 |
-| 24 | Noví nováčci | Liberec | 1 | 15 |
-| 24 | Klavír | Banská Štiavnica | 1 | 15 |
-| 24 | Bitcoin of a Down | Levice | 1 | 15 |
-| 27 | The Beartles | Asunción | 1 | 13 |
-| 28 | MARTEES-BTC | Králův Dvůr | 1 | 7 |
-| 28 | Andrea | Levice | 1 | 7 |
+| 1 | Hobitín | Ledeč nad Sázavou | 1 | 22 |
+| 2 | Pokec o Svobodě | Praha | 1 | 21 |
+| 2 | Satoshiho Půllitr | Plzeň | 1 | 21 |
+| 2 | Alfrédovci | Olomouc | 1 | 21 |
+| 2 | Jdeme na nulu | Brno | 1 | 21 |
+| 2 | Hrnečci | Brno | 1 | 21 |
+| 2 | Space B | Banská Bystrica | 1 | 21 |
+| 8 | NO A CO | Praha | 1 | 20 |
+| 8 | Bratrství nápadů | Liberec | 1 | 20 |
+| 8 | Plzničkári | Banská Bystrica | 1 | 20 |
+| 8 | Baťovci Lite | Partizánske | 1 | 20 |
+| 8 | Plan B | Banská Štiavnica | 1 | 20 |
+| 8 | Prievidza21Team | Prievidza | 1 | 20 |
+| 8 | Horká Půda | Brandýs nad Labem | 1 | 20 |
+| 8 | Olimpia | Asunción | 1 | 20 |
+| 8 | BIP 333 | Asunción | 1 | 20 |
+| 17 | MFF Fuckboyz | Praha | 1 | 19 |
+| 17 | BTC Forever | Ostrava | 1 | 19 |
+| 17 | Hošťálková | Valašské Meziříčí | 1 | 19 |
+| 20 | Lord Seno | Levice | 1 | 18 |
+| 20 | Tatran Hodlers | Poprad | 1 | 18 |
+| 22 | Kurucovci | Brno | 1 | 17 |
+| 23 | BTC One Woman Show | Kladno | 1 | 16 |
+| 23 | Smoky | Levice | 1 | 16 |
+| 25 | Noví nováčci | Liberec | 1 | 15 |
+| 25 | Klavír | Banská Štiavnica | 1 | 15 |
+| 25 | Bitcoin of a Down | Levice | 1 | 15 |
+| 28 | The Beartles | Asunción | 1 | 13 |
+| 29 | MARTEES-BTC | Králův Dvůr | 1 | 7 |
+| 29 | Andrea | Levice | 1 | 7 |
 
 ### Pokročilí
 
